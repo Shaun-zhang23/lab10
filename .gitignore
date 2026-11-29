@@ -1,0 +1,25 @@
+# Build artifacts
+bin/
+obj/
+.vs/
+
+# NuGet packages folder
+packages/
+
+# IDE
+*.user
+*.suo
+*.vsidx
+
+# Local database files
+App_Data/*.mdf
+App_Data/*.ldf
+App_Data/*.log
+**/App_Data/*.mdf
+**/App_Data/*.ldf
+**/App_Data/*.log
+
+# Documents (assignment deliverables, not source code)
+*.pdf
+*.doc
+*.docx
